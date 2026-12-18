@@ -1,0 +1,6 @@
+id,title,publisher,version,url,accessed,license
+REF-CWE,MITRE Common Weakness Enumeration (CWE),MITRE,5.0 (2026-10-28),https://cwe.mitre.org/,2026-12-06,CWE Terms of Use
+REF-EMB3D,MITRE EMB3D Threat Model,MITRE,2.0.2 (2026-06-01); STIX 2.0.1 dataset,https://emb3d.mitre.org/,2026-12-06,EMB3D Terms of Use
+REF-CVSS4,CVSS v4.0 Specification,FIRST,4.0 (2023-11-01),https://www.first.org/cvss/v4.0/,2026-12-06,FIRST CVSS Terms of Use
+REF-ISTG,OWASP IoT Security Testing Guide,OWASP Foundation,main c7602460d234733a235688c8fbeb0f8eb2e472ef; release v1.0.0 (2024-03-01),https://owasp.org/www-project-iot-security-testing-guide/,2026-12-06,CC BY-SA 4.0
+REF-LINDDUN,LINDDUN Privacy Threat Modeling Framework,KU Leuven,LINDDUN GO/PRO/MAESTRO (site accessed 2026-12-06),https://linddun.org/,2026-12-06,See site terms

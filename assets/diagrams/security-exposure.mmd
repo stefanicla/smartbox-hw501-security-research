@@ -1,0 +1,21 @@
+flowchart LR
+  A["Product-wide default<br/>WPA2 passphrase"] --> B["Local AP access"]
+  B --> C["Unauthenticated<br/>management API"]
+  C --> D["Command injection<br/>via /getlogs"]
+  D --> E["Root on the adapter"]
+  E --> F["Keys, logs, settings"]
+  E --> G["Unsigned firmware<br/>update path"]
+  G --> H["Persistence capability<br/>not demonstrated"]
+  F --> I["AirPlay / Bluetooth<br/>pairing identities"]
+  I -.-> J["Impersonation / MITM<br/>inferred, not demonstrated"]
+  E -.-> K["Phone or vehicle<br/>compromise<br/>not demonstrated"]
+
+  classDef confirmed fill:#ffffff,stroke:#1f2328,stroke-width:2px,color:#1f2328
+  classDef inferred fill:#ffffff,stroke:#6b7280,stroke-width:2px,stroke-dasharray:6 4,color:#1f2328
+  class A,B,C,D,E,F,G,H,I confirmed
+  class J,K inferred
+```
+
+Legend: solid boxes are supported by the assessment; dashed boxes are inferred
+or explicitly not demonstrated. The confirmed consequence is compromise of the
+adapter, not of the phone or the vehicle.

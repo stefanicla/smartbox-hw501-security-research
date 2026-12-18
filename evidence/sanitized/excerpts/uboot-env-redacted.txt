@@ -1,0 +1,12 @@
+Selected U-Boot environment variables only; device-unique values removed.
+
+boot_normal=sunxi_flash read 82000000 ${boot_partition};bootm 82000000
+boot_recovery=<recovery boot command>
+boot_fastboot=fastboot
+bootdelay=0
+selinux=0
+
+No verify= or secure= variable was present. The environment was read with
+fw_printenv through the confirmed runtime path; FEL, fastboot, and recovery
+were not exercised. The absence of a verification variable is an observation,
+not proof that the hardware fuse cannot be provisioned.

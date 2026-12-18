@@ -1,0 +1,20 @@
+Sanitized summary of the downloadable log bundle.
+
+Bundle size: 305,152 bytes
+Contents:
+- app.log  244,445 bytes
+- dmesg.log 24,131 bytes
+- bt.log    32,768 bytes
+
+The bundle is created in the served web root by the /getlogs handler and is
+downloadable from the access point. The contents include the AP passphrase,
+SSID/BSSID, chip ID, phone name/MAC, AUTHREQ frames, and a Bluetooth link key.
+No raw values, phone identifiers, or host identifiers are reproduced here.
+
+The UDISK-dumped app.log is a different copy: 283,118 bytes, 4,290 lines, and
+28 boots. The bundle copy is 244,445 bytes and 3,722 lines. Do not treat them
+as the same artifact.
+
+The 305,152-byte bundle exists at the project-root evidence directory. An
+earlier note that said it was not retained was scoped to a different directory
+and is corrected in docs/corrections.md.

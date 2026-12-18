@@ -1,0 +1,26 @@
+Sanitized ADB static and runtime summary.
+
+Static:
+- adbd runs as root (PID 226 observed through the Wi-Fi RCE, not through ADB).
+- FunctionFS endpoints under /dev/usb-ffs/adb; gadget IDs 18d1:4ee1.
+- RSA host authentication is implemented but gated on ADB_AUTH_ENABLE == "1".
+- The flag is zero-initialized; no script or application sets it.
+- /mnt/UDISK/adb_keys is absent.
+- The smartsocket is compiled with a 0.0.0.0:5037 bind.
+
+Runtime, 2026-11-28 USB-configured boot:
+- adbd PID 226, uid 0.
+- No 5037 listener in netstat.
+- Host USB tests did not enumerate 18d1:4ee1; adb devices was empty.
+- Runtime ADB_AUTH_ENABLE was not captured (404 on /proc/<pid>/environ).
+
+Runtime, 2026-12-06 power-adapter boot:
+- adbd was not running.
+- /sys/class/android_usb/android0 and /dev/usb-ffs/adb were absent.
+- /mnt/UDISK/adb_keys was absent.
+- Port 5037 was closed.
+
+Conclusion: the root ADB daemon is present when the USB ADB function is started;
+host access was not established in the tested configurations. The reversible
+USB-mode test is described in the methodology; its result is recorded separately
+if it was performed.

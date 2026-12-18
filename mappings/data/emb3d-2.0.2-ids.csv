@@ -1,0 +1,77 @@
+id,type,name,category_or_maturity,source,version,accessed
+TID-108,threat,ROM/NVRAM Data Extraction or Modification,proof of concept,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-201,threat,Inadequate Bootloader Protection and Verification,observed adversarial technique,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-202,threat,Exploitable System Network Stack Component,known exploitable weakness,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-203,threat,Malicious OS Kernel Driver/Module Installable,observed adversarial technique,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-204,threat,Untrusted Programs Can Access Privileged OS Functions,proof of concept,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-206,threat,Memory Management Protections Subverted,known exploitable weakness,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-211,threat,Device Allows Unauthenticated Firmware Installation,observed adversarial technique,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-213,threat,Faulty FW/SW Update Integrity Verification,known exploitable weakness,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-215,threat,Unencrypted SW/FW Updates,proof of concept,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-216,threat,Firmware Update Rollbacks Allowed,observed adversarial behavior,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-219,threat,OS/Kernel Privilege Escalation,observed adversarial technique,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-224,threat,Excessive Access via Software Diagnostic Features,observed adversarial technique,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-226,threat,Device leaks security information in logs,known exploitable weakness,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-310,threat,Remotely Accessible Unauthenticated Services,observed adversarial technique,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-311,threat,Default Credentials,observed adversarial technique,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-322,threat,Cross Site Request Forgery (CSRF),observed adversarial technique,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-327,threat,Out of Bounds Memory Access,known exploitable weakness,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-328,threat,Hardcoded Credentials,observed adversarial technique,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+TID-329,threat,Improper Password Storage,known exploitable weakness,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-001,mitigation,Software Only Bootloader Authentication,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-002,mitigation,Hardware-backed Bootloader Authentication,intermediate,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-004,mitigation,Memory Hardening Against Code Injection,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-009,mitigation,Runtime System Integrity Checking,intermediate,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-010,mitigation,No Runtime OS Driver Loading,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-012,mitigation,OS-based Access Control Mechanisms,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-013,mitigation,Process and Thread Memory Segmentation,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-016,mitigation,Least Functionality,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-017,mitigation,Security-relevant Auditing and Logging,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-018,mitigation,Require Authentication for Privileged Functions,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-025,mitigation,End-of-Life Management Features,leading,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-026,mitigation,Secure Firmware Update,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-027,mitigation,Validated Cryptographic Libraries,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-028,mitigation,Hardware-backed Key Storage,intermediate,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-030,mitigation,Firmware Rollback Protections,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-033,mitigation,Unique and Unpredictable Factory Preinstalled Secret Keys,intermediate,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-035,mitigation,Encrypt Network Traffic,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-038,mitigation,Authenticate for Administrative Actions,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-039,mitigation,Restrict Software Diagnostic Functions,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-041,mitigation,Cryptographically Signed Vendor-supplied Programs,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-043,mitigation,Manage Default Login Credentials,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-044,mitigation,Strong Cryptographic Algorithms and Protocols,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-049,mitigation,Secure Password Storage,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-054,mitigation,Encrypt and Authenticate Non-volatile Storage Contents,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-057,mitigation,Disable Physical Development and Debugging Ports,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-058,mitigation,Engage Hardware Readout Protection Mechanisms,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-071,mitigation,Sanitized and Escaped User Data for Web Applications,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-073,mitigation,Secure HTTP Session Management,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-074,mitigation,Cross Site Request Forgery Mitigations,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-078,mitigation,HTTP Request/Response Validation,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-079,mitigation,Remove Undocumented Network Functionality,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-083,mitigation,Network Firewall/Access Control List,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-084,mitigation,Restrict Sensitive Data from Logs,foundational,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+MID-086,mitigation,Hardware Enforcement of Memory Access,leading,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-12,property,Device includes Memory/Storage (external to CPU),Hardware,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-21,property,Device includes a bootloader,System Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-22,property,Device includes a debugging capabilities,System Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-23,property,Device includes OS/kernel,System Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-27,property,Device includes support for firmware/software updates,System Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-28,property,Device stores logs of system events and information,System Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-33,property,"Device includes interactive applications, services, or user interfaces",Application Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-34,property,Device stores logs of application events and information,Application Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-41,property,Device exposes remote network services,Networking,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-231,property,Device includes an operating system that uses drivers/modules that can be loaded,System Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-271,property,Device has firmware or software that is not cryptographically checked for integrity validation,System Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-273,property,Device has unencrypted firmware updates,System Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-274,property,Device includes user firmware/software version selection during updates,System Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-311,property,Device includes the usage of a web/HTTP applications,Application Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-312,property,Device includes programming languages and libraries,Application Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-331,property,Device includes unauthenticated services,Application Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-332,property,Device includes authenticated services,Application Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-2321,property,Device lacks an access enforcement/privilege mechanism,System Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-2322,property,Device deploys an access enforcement/privilege mechanism,System Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-3122,property,"Device includes support for manual memory management programming languages (e.g. C, C++)",Application Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-3321,property,Device includes passwords to authenticate the users,Application Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-3322,property,Device includes cryptographic mechanism to authenticate users and sessions,Application Software,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06
+PID-4113,property,"Device includes cryptographic functions for sensitive data, such as encryption or authentication",Networking,MITRE EMB3D,2.0.2 / STIX 2.0.1,2026-12-06

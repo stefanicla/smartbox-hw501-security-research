@@ -1,0 +1,12 @@
+Sanitized summary of the reboot capture.
+
+Packets: 188
+Drops: 0
+Observed: DHCP replies, ARP, and the host's own traffic.
+No autonomous external traffic from the adapter was observed.
+check license status:1 at approximately 1.833 s after boot.
+Default route added approximately 16 s after boot.
+
+The unit was already licensed; activation was not exercised. The reboot was a
+normal reboot, not a persistence test. The raw pcap and host identifiers are
+withheld.

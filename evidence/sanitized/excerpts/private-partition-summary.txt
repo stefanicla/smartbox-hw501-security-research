@@ -1,0 +1,10 @@
+Sanitized summary of the private partition.
+
+Size: 65,536 bytes (64 KiB)
+First 32 bytes: high entropy (29 distinct values; about 4.78 bits per byte)
+Remainder: 0xFF filler
+No strings, magic, header, IV, or authentication tag was identified.
+No match to the AirPlay, Bluetooth, AES, or root-password material.
+
+Purpose: unknown. The value could be a key, a seed, a digest, or ciphertext.
+Encryption cannot be confirmed. The 32-byte value is withheld.

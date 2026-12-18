@@ -1,0 +1,15 @@
+Selected kernel configuration options; no exploit is implied.
+
+CONFIG_EXPERT=y
+CONFIG_MULTIUSER=n
+CONFIG_MODULE_SIG unset
+CONFIG_SECURITY unavailable
+No KASLR, W^X, stack protector, FORTIFY, hardened usercopy, init-on-alloc,
+slab freelist randomization, or page poisoning.
+No LSM, seccomp, or user namespaces.
+/proc/config.gz exposed; dmesg unrestricted.
+debugfs, io_uring, and raw packet sockets compiled in.
+/dev/mem, kexec, SysRq, kallsyms, and kcore off.
+
+The configuration is confirmed from the embedded IKCONFIG. No standalone kernel
+exploit was demonstrated.

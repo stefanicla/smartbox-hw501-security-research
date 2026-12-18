@@ -1,0 +1,14 @@
+Sanitized MTD partition summary from the read-only runtime inspection.
+
+mtd0  uboot        320 KiB   bootloader / eGON.BT0
+mtd1  env           64 KiB   U-Boot environment
+mtd2  env-redund    64 KiB   redundant U-Boot environment
+mtd3  boot           4 MiB   Android boot image / kernel
+mtd4  private       64 KiB   opaque value, purpose unknown
+mtd5  rootfs         5 MiB   SquashFS root filesystem
+mtd6  rootfs_data  512 KiB   JFFS2 overlay
+mtd7  app            5 MiB   SquashFS application partition
+mtd8  UDISK          1 MiB   JFFS2 settings, keychain, BT cache, logs
+
+The earlier working report said "9 partitions" but named only 8; this list
+includes mtd0. The full SPI flash was not acquired as a single image.

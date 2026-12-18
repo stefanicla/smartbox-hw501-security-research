@@ -1,0 +1,15 @@
+Selected UpdateServer strings and file offsets; no keys or private paths.
+
+0x269a0  uploadappdatas
+0x26c24  requestupdate
+0x26c7c  tar -xvf
+0x270e4  getlogs / applogs
+
+The update path also contains:
+- chunk upload to a temporary archive;
+- an MD5 comparison against a value supplied in the same archive;
+- a dd write to /dev/by-name/app;
+- no signature, TLS, hardware/version check, or anti-rollback check observed.
+
+The final flash was not executed. This excerpt is a static-code summary, not a
+record of a successful update.

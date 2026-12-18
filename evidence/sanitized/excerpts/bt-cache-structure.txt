@@ -1,0 +1,12 @@
+Sanitized structure of the Bluetooth pairing cache.
+
+Records: 5 non-empty TLV records
+Paired phones: 2
+Names: 2 (withheld)
+MAC addresses: 2 (withheld)
+Distinct 16-byte values: 3
+Additional values: SMER and SMIR, 16 bytes each, purpose unknown
+
+One 16-byte value matches the link key printed in bt.log. Two more are inferred
+bond keys. The cache is on a writable JFFS2 filesystem with no integrity
+protection. The TLV values, names, and addresses are withheld.

@@ -1,0 +1,16 @@
+Sanitized summary of the 240-second idle capture.
+
+Duration: 240 s (20:41:40–20:45:42)
+Packets: 109
+Drops: 0
+
+No autonomous external traffic from the adapter was observed. The observed
+traffic was local HTTP to 192.168.5.1:80, ARP, and synthetic ICMP/DNS generated
+by the tester. The unit was already licensed (check license status:1).
+
+The capture was taken on the Wi-Fi side of the host, with the host's Ethernet as
+the default route. Host identifiers and the raw pcap are withheld.
+
+Absence of traffic in this window is not proof of absence in other phases.
+Activation on an unlicensed unit and OTA flows triggered from the UI were not
+exercised.

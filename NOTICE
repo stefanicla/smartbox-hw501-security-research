@@ -1,0 +1,56 @@
+# Notice
+
+## Independent research
+
+This is independent security research by `stefanicla` (GitHub). It is not
+affiliated with, endorsed by, or sponsored by the manufacturer of the SmartBox
+HW501, Apple, Google, or any other vendor mentioned in the repository. Product
+names are used only to identify the tested device and the technologies it
+implements.
+
+## Trademarks
+
+Apple, CarPlay, AirPlay, iPhone, and related marks are trademarks of Apple Inc.
+Android, Android Auto, and Google are trademarks of Google LLC. Allwinner,
+OpenWrt, BusyBox, Linux, and other names are trademarks of their respective
+owners. No trademark license is granted.
+
+## Third-party material
+
+No vendor firmware image, extracted filesystem, proprietary SDK, vendor binary,
+or vendor-supplied product photograph is redistributed in this repository. The
+device and packaging photographs were taken by the researcher. Published hashes
+and short, sanitized excerpts are provided for verification. Third-party
+framework text and identifiers remain under their own terms:
+
+- MITRE CWE — CWE Terms of Use.
+- MITRE EMB3D — EMB3D Terms of Use.
+- FIRST CVSS v4.0 — FIRST CVSS Terms of Use.
+- OWASP IoT Security Testing Guide — CC BY-SA 4.0.
+- LINDDUN — see the LINDDUN site terms.
+
+The repository's own documentation, diagrams, charts, and photographs are
+CC BY 4.0; its original scripts are MIT. See `LICENSE`, `LICENSE-CC-BY-4.0`, and
+`LICENSE-MIT`.
+
+## AI-assisted research
+
+The assessment was conducted with an AI-assisted workflow:
+
+- Underlying model: `deepseek-v4.1-flash` (DeepSeek V4.1 Flash).
+- Agent interface and orchestration: Claude Code CLI 2.1.337.
+- Reverse-engineering tools: REA MCP 6.9.0, Ghidra 12.2 PUBLIC, and supporting
+  local tools.
+- Human role: the researcher set the scope, authorized dynamic tests, reviewed
+  the evidence, and is responsible for the published conclusions.
+
+Analysis tools ran locally. Model inference is remote. The publication does not
+claim that all research data remained on the local host. See
+`docs/ai-assisted-research.md` for the detailed methodology and limitations.
+
+## No warranty
+
+The material is provided for defensive security research and education. It is
+not a product certification, a compliance statement, or a guarantee that the
+device is safe or unsafe in every configuration. See the limitations in
+`docs/limitations.md`.

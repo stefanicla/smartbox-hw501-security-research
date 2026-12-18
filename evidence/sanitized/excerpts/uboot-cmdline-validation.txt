@@ -1,0 +1,23 @@
+Sanitized summary of the 2026-12-06 boot-configuration check.
+
+Runtime /proc/cmdline
+- earlyprintk=sunxi-uart,0x42500000
+- console= (empty)
+- loglevel=3
+
+U-Boot environment
+- loglevel=8
+- selinux=0
+- boot_normal=sunxi_flash read 82000000 ${boot_partition};bootm 82000000
+- boot_recovery and boot_fastboot=fastboot present
+- No verify= or secure= variable.
+
+The loglevel discrepancy is real: the runtime command line says 3, the dumped
+environment says 8. The environment and the command line were read at different
+times; do not assert one value as universally current.
+
+MTD and mount
+- Nine MTD partitions: uboot 320 KiB, env 64 KiB, env-redund 64 KiB, boot 4 MiB,
+  private 64 KiB, rootfs 5 MiB, rootfs_data 512 KiB, app 5 MiB, UDISK 1 MiB.
+- App partition mounted read-only SquashFS; UDISK read-write JFFS2; rootfs
+  overlay read-write.

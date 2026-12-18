@@ -1,0 +1,9 @@
+Sanitized runtime listener summary.
+
+0.0.0.0:80       UpdateServer (HTTP management UI/API)
+0.0.0.0:<dynamic>  CPAAProxyEx (39801 in the 2026-11-28 audit; 34509 in the 2026-12-06 validation)
+127.0.0.1:5354   mdnsd
+
+Port 5037 (ADB smartsocket) was not listening at runtime in the tested
+configuration. The binary contains a static 0.0.0.0:5037 bind, but the runtime
+listener was absent. Host and device IP addresses are not reproduced.

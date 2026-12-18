@@ -1,0 +1,14 @@
+Sanitized excerpt from the privilege check used for SBX-2026-01.
+
+Only the fields relevant to the claim are reproduced. Process IDs, command
+output, and unrelated lines are omitted.
+
+Uid: 0 0 0 0
+Gid: 0 0 0 0
+CapEff: 000000003f00000000ffffffff
+
+The process was the shell child of the web server, so the injected command
+inherited the server's credentials. In the 2026-12-06 validation, the web
+server's own /proc/195/status returned Uid/Gid 0; PID 195 is UpdateServer. The
+injected `id` output was not captured (0 bytes); the proof of root is the status
+output, not an `id` string.

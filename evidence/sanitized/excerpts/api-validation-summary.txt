@@ -1,0 +1,18 @@
+Sanitized summary of the 2026-12-06 API method and CORS checks.
+
+Read-only handlers
+- GET /getboxinfos, /getcarlifeinfos, /getboxsettings, /getupdatestatus:
+  HTTP 200, with Access-Control-Allow-Origin: *.
+
+Method handling
+- OPTIONS on the read handlers and on updateboxsettings, requestupdate,
+  uploadappdatas, and setupp2p returned HTTP 501 Method Not Implemented.
+- A preflight OPTIONS with Origin and Access-Control-Request-Method headers did
+  not return an Access-Control-Allow-Origin header.
+
+Scope
+- No state-changing handler was called with valid parameters.
+- /factoryreset was not called.
+- The GET /getboxsettings response includes a LastAADevAddr field; its value is
+  withheld. The read surface is confirmed; the effects of the state-changing
+  handlers remain inferred.

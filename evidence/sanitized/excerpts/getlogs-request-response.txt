@@ -1,0 +1,18 @@
+Sanitized summary of the benign /getlogs validation (2026-11-28).
+
+This is not a raw capture. Host and device identifiers, the full request body,
+and the generated archive name have been removed. The marker command was benign
+and wrote a file only in the device's volatile /tmp/boxupdate directory.
+
+Observed sequence
+-----------------
+1. POST /getlogs with a JSON body whose datetime field contained a benign
+   command substitution.
+2. HTTP 200 response. The datetime value was reflected into the generated tar
+   name, which is the mechanism that runs the substitution.
+3. GET /<marker> returned HTTP 200 with the marker body.
+4. A second benign request removed the marker.
+5. A follow-up GET of the marker returned 404.
+
+The test did not modify firmware, persistent storage, licensing, or settings.
+The full reproduction detail is kept in the private disclosure package.

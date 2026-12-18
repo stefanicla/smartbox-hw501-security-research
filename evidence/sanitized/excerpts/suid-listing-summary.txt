@@ -1,0 +1,10 @@
+Mode-preserving SquashFS listing summary.
+
+Root filesystem: 265 non-directory entries checked.
+Application partition: 43 non-directory entries checked.
+SUID/SGID entries: none found (no 0o4xxx or 0o2xxx mode).
+
+The extracted on-disk copies lost mode and ownership metadata, so this listing
+is the better source for SUID. Ownership/UID-GID values and unlisted directories
+remain unknown. "No SUID found" is a narrow negative result, not proof that no
+privileged file exists anywhere.

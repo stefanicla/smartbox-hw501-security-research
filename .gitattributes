@@ -1,0 +1,19 @@
+* text=auto eol=lf
+
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+
+*.svg text
+*.mmd text
+*.md text
+*.csv text
+*.json text
+
+*.sh text eol=lf
+*.py text eol=lf
+*.mjs text eol=lf

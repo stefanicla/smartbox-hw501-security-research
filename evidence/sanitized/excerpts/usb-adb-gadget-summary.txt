@@ -1,0 +1,28 @@
+Sanitized summary of the 2026-12-06 direct-USB ADB function test.
+
+Configuration
+- The dongle was connected directly to the host's USB port. The host initially
+  saw no new USB device.
+- Running `/etc/setusbfunc.sh adb 0x18d1 0x4ee1 0` created gadget `g1` with:
+  - idVendor `0x18d1`
+  - idProduct `0x4ee1`
+  - functions `accessory.usb0` and `ffs.adb`
+  - UDC `44100000.udc-controller`
+- `adbd` started as PID 427, uid 0.
+
+UDC state
+- `/sys/class/udc/44100000.udc-controller/state`: `not attached`
+- `/sys/class/udc/44100000.udc-controller/current_speed`: `UNKNOWN`
+- The host saw no new USB device; `adb devices -l` was empty.
+
+Re-attach
+- After re-attaching on another port, the device rebooted; gadget `g1` was gone
+  and `adbd` was not running.
+- The UDC still reported `state: not attached`; the host still saw no device.
+
+Interpretation
+This confirms that the daemon starts as root when the USB function is switched.
+It does not establish host access: the USB controller reported no attachment on
+the data path. The result is a physical/UDC connection result, not an
+authentication result. The function switch is volatile and is restored by a
+reboot.

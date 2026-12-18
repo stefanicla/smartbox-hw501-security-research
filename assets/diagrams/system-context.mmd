@@ -1,0 +1,13 @@
+flowchart LR
+  Phone["Smartphone<br/>CarPlay / Android Auto"] <-->|"Wireless CarPlay / AA<br/>Wi-Fi + Bluetooth"| Adapter["SmartBox HW501<br/>Allwinner V821<br/>Linux 5.4.220"]
+  Adapter <-->|"USB"| Head["Vehicle infotainment<br/>head unit"]
+  Adapter ---|"Local AP 192.168.5.1/24<br/>HTTP :80, mDNS"| Admin["Local management<br/>web UI / API"]
+  Adapter -.->|"Plain HTTP<br/>activation / OTA / BT auth"| Vendor["Vendor infrastructure<br/>static endpoints"]
+  Attacker["Nearby Wi-Fi attacker"] -.->|"Join AP with<br/>default passphrase"| Adapter
+  Adapter -.->|"AirPlay / BT identities"| Identities["Pairing secrets<br/>on UDISK"]
+```
+
+Legend: solid lines are observed or directly evidenced paths; dotted lines are
+inferred, conditional, or static-only paths. The attacker path requires
+proximity and knowledge of the product-wide default passphrase. No path to the
+phone or vehicle was demonstrated.

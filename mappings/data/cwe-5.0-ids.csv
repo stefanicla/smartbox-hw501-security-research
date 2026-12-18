@@ -1,0 +1,24 @@
+id,name,source,version,accessed
+CWE-78,Improper Neutralization of Special Elements used in an OS Command,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-200,Exposure of Sensitive Information to an Unauthorized Actor,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-287,Improper Authentication,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-306,Missing Authentication for Critical Functionality,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-312,Cleartext Storage of Sensitive Information,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-319,Cleartext Transmission of Sensitive Information,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-321,Use of Hard-coded Cryptographic Key,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-347,Improper Verification of Cryptographic Signature,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-352,Cross-Site Request Forgery,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-354,Improper Validation of Integrity Check Value,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-359,Exposure of Private Personal Information to an Unauthorized Actor,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-494,Download of Code Without Integrity Check,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-521,Weak Password Requirements,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-522,Insufficiently Protected Credentials,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-532,Insertion of Sensitive Information into Log File,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-693,Protection Mechanism Failure,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-732,Incorrect Permission Assignment for Critical Resource,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-798,Use of Hard-coded Credentials,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-942,Permissive Cross-domain Security Policy with Untrusted Domains,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-1104,Use of Unmaintained Third Party Components,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-1188,Initialization of a Resource with an Insecure Default,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-1392,Use of Default Credentials,MITRE CWE,5.0 (2026-10-28),2026-12-06
+CWE-1395,Dependency on Vulnerable Third-Party Component,MITRE CWE,5.0 (2026-10-28),2026-12-06

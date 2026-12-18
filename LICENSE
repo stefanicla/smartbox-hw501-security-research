@@ -1,0 +1,42 @@
+# License
+
+This repository uses two licenses for different kinds of original material.
+
+## Documentation, diagrams, charts, photographs, and the accessible report
+
+Copyright (c) 2026 stefanicla.
+
+The original documentation, diagrams, charts, device photographs, and the
+accessible security assessment are licensed under the **Creative Commons
+Attribution 4.0 International** license (CC BY 4.0). The full legal code is in
+`LICENSE-CC-BY-4.0`. You may share and adapt the material for any purpose,
+including commercially, provided you give appropriate credit, link to the
+license, and indicate whether changes were made.
+
+## Original analysis scripts
+
+Copyright (c) 2026 stefanicla.
+
+The original scripts in `scripts/` are licensed under the **MIT License**. The
+full text is in `LICENSE-MIT`.
+
+## What these licenses do not cover
+
+The licenses apply only to original material created for this research. They do
+not apply to:
+
+- vendor firmware, binaries, libraries, or extracted filesystems;
+- Apple, Google, Allwinner, OpenWrt, BusyBox, or other third-party code;
+- product names, logos, or trademarks;
+- third-party framework text or data, which remains under its own license.
+
+The original device and packaging photographs were taken by the researcher and
+are covered by CC BY 4.0.
+
+See `NOTICE` for attribution and non-affiliation statements. No vendor firmware
+or third-party binary is redistributed in this repository.
+
+## Attribution
+
+Attribution name: `stefanicla` (GitHub). The same name is used in `NOTICE`, the
+README, the PDF metadata, and the Git commit author.

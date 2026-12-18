@@ -1,0 +1,19 @@
+Sanitized summary of the 2026-12-06 runtime inspection.
+
+UpdateServer
+- PID 195, Uid/Gid 0 (root).
+- Command line: /tmp/UpdateServer -root /tmp/boxupdate/ -index_files index_cptowlcp.html.
+- The server process itself runs as root; the /getlogs child inherits that identity.
+
+Other services
+- CPAAProxyEx: PID 119, root. Listener on a dynamic TCP port (34509 in this run;
+  39801 in the 2026-11-28 audit). Protocol and purpose were not established.
+- mdnsd: PID 159, loopback 127.0.0.1:5354.
+- hostapd: PID 199; udhcpd: PID 157.
+- Port 5037 (ADB smartsocket) was not listening.
+- adbd was not running in this power-adapter boot; the Android USB sysfs path and
+  /dev/usb-ffs/adb were absent. A prior USB-configured boot observed adbd PID 226
+  as root.
+
+The injection leaves short-lived `sh -c tar ...` children in volatile /tmp;
+they are removed by reboot. No persistent change was made.

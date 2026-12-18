@@ -1,0 +1,19 @@
+Sanitized endpoint and payload-field strings.
+
+Activation / licensing:
+  http://124.222.149.224/act.php?fun=activation
+  http://124.222.149.224/act.php?fun=timestamp
+  http://124.222.149.224/act.php?fun=actstatus
+  Fields: sign, hwtype, timestamp, cpuid, mfiid, osinfo
+  osinfo is the output of `cat /proc/version`.
+  No activation request was observed; the unit was already licensed.
+
+Bluetooth authentication:
+  http://49.234.37.233:8000/auth_request
+  Fields: user_name, user_passkey, bt_mac, wifi_mac, cpu_id, flash_id,
+          sn_id, other_id, random_id
+  AES-128-ECB with hardcoded keys; key values are withheld.
+  The observed runtime frame is +AUTHREQ=<MAC><64 hex>, not the JSON.
+  The HTTP JSON dispatch was not demonstrated.
+
+The device identifiers, MAC addresses, and key values are withheld.

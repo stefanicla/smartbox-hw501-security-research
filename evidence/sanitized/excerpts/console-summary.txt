@@ -1,0 +1,17 @@
+Sanitized summary of the root hash and console configuration.
+
+/etc/shadow:
+- root entry uses a 13-character traditional DES hash;
+- the hash was not cracked with the common wordlist used in the assessment;
+- the hash value is withheld.
+
+/etc/inittab:
+- configures a root respawn shell on /dev/console.
+
+Runtime:
+- the kernel command line has an empty console= value;
+- the kernel logged "unable to open an initial console";
+- UART0 earlyprintk is enabled;
+- physical UART reachability was not verified.
+
+The console configuration is confirmed; the physical path is not.

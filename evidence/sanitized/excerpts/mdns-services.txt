@@ -1,0 +1,20 @@
+mDNS services and TXT keys observed statically.
+
+Registered or browsed services:
+_carplay-ctrl._tcp
+_airplay._tcp
+_raop._tcp
+_mfi-config._tcp
+_hap._tcp
+_airport._tcp
+_http._tcp
+
+TXT keys present in the binary:
+serial_number, deviceID, model, features, srcvers, protovers, manufacturer,
+statusFlags, name
+
+Runtime TXT values, instance names, and host names were not observed. A
+2026-12-06 targeted query for these service types from the AP-side address timed
+out; no adapter response was observed. The finding is an exposure capability,
+not a confirmed serial-number leak, and the dynamic result for this run was
+negative.

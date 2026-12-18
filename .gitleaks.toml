@@ -1,0 +1,13 @@
+# Gitleaks configuration for this research repository.
+# The default rules are used; the only allowlist is for framework identifiers,
+# which the generic-api-key rule can mistake for credentials.
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "OWASP ISTG test identifiers are not credentials"
+regexTarget = "match"
+regexes = [
+  '''ISTG-[A-Z0-9\[\]-]+''',
+]

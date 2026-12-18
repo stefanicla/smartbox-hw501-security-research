@@ -1,0 +1,17 @@
+ELF hardening inventory.
+
+Application partition (17 ELF objects):
+- ET_EXEC, non-PIE
+- stripped
+- no stack canary
+- NX stack
+- partial RELRO (no BIND_NOW)
+- no FORTIFY
+
+Root filesystem:
+- BusyBox, adbd, UpdateServer: ET_EXEC
+- hostapd, wpa_supplicant: PIE, full RELRO
+- no canary on the executables and modules examined
+
+These are build-time properties. They do not prove an exploit; they describe
+the mitigations an attacker would face.

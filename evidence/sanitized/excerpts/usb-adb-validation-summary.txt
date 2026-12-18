@@ -1,0 +1,18 @@
+Sanitized summary of the 2026-12-06 USB and ADB state.
+
+Power-adapter boot
+- adbd was not running.
+- /sys/class/android_usb/android0 was absent.
+- /dev/usb-ffs/adb was absent.
+- /mnt/UDISK/adb_keys was absent.
+- UDISK contained Keychains/default.keychain (633 B), feasycom records (8 B and
+  1552 B), and bt_info (256 B). Only file metadata was read; contents are
+  withheld.
+
+Prior observation
+- In the earlier USB-configured boot, adbd was observed as PID 226 with uid 0,
+  and the gadget used 18d1:4ee1. Host access was still not established.
+
+Reversible test
+- /etc/setusbfunc.sh creates configfs/functionfs state and starts adbd; it does
+  not write persistent files. The USB function test is restored by reboot.

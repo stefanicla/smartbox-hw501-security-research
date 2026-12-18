@@ -1,0 +1,16 @@
+Sanitized structure of the AirPlay pairing identity.
+
+Container: Apple binary plist
+Item class: kSecClassGenericPassword
+Service / label: AirPlay Pairing Identity
+Access group: com.apple.airplay.pairing
+Accessibility: kSecAttrAccessibleAlways
+Synchronizable: true
+Type: APId
+
+kSecValueData length: 129 bytes
+Format: 64 hexadecimal characters + "+" + 64 hexadecimal characters
+Interpretation: 32-byte Ed25519 public key + 32-byte private seed
+
+The UUID, public key, private seed, and file hash are withheld. The seed is
+stored in clear; no passphrase or hardware wrapping was observed.

@@ -1,0 +1,31 @@
+id,name,source,revision,accessed
+ISTG-DES-AUTHZ-001,Unauthorized Access to the Data Exchange Service,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-DES-CONF-001,Usage of Outdated Software,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-DES-CRYPT-001,Usage of Weak Cryptographic Algorithms,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-DES-INFO-001,Disclosure of Implementation Details,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-DES-INFO-002,Disclosure of Ecosystem Details,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-DES-INFO-003,Disclosure of User Data,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-DES-INPV-001,Insufficient Input Validation,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-DES-INPV-002,Code or Command Injection,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-DES-SCRT-001,Access to Confidential Data,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-FW-CONF-001,Usage of Outdated Software,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-FW[INST]-CRYPT-001,Insufficient Verification of the Bootloader Signature,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-FW[INST]-INFO-001,Disclosure of User Data,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-FW[UPDT]-AUTHZ-001,Unauthorized Firmware Update,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-FW[UPDT]-CRYPT-001,Insufficient Firmware Update Signature,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-FW[UPDT]-CRYPT-003,Insecure Transmission of the Firmware Update,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-FW[UPDT]-CRYPT-004,Insufficient Verification of the Firmware Update Signature,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-FW[UPDT]-LOGIC-001,Insufficient Rollback Protection,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-MEM-INFO-004,Disclosure of User Data,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-MEM-INFO-005,Insecure Binary Compilation Options,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-MEM-SCRT-001,Unencrypted Storage of Secrets,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-PROC-AUTHZ-001,Unauthorized Access to the Processing Unit,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-PROC-AUTHZ-002,Privilege Escalation,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-UI-AUTHZ-001,Unauthorized Access to the Interface,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-UI-CONF-001,Usage of Outdated Software,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-WRLS-AUTHZ-001,Unauthorized Access to the Interface,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-WRLS-CRYPT-001,Usage of Weak Cryptographic Algorithms,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-WRLS-INFO-001,Disclosure of Implementation Details,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-WRLS-INFO-002,Disclosure of Ecosystem Details,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-WRLS-INFO-003,Disclosure of User Data,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06
+ISTG-WRLS-INPV-002,Code or Command Injection,OWASP ISTG,main c7602460d234733a235688c8fbeb0f8eb2e472ef,2026-12-06

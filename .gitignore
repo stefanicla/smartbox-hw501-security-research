@@ -1,0 +1,70 @@
+# Defense-in-depth only. The primary control is explicit file selection.
+# Raw firmware, dumps, logs, captures, keys, and private session data must never
+# be added to this repository.
+
+# Private research material
+private-disclosure/
+work/
+security-audit/
+artifacts/
+
+# Firmware and dumps
+*.bin
+*.img
+*.dump
+*.raw
+*.tar
+*.tgz
+*.tlv
+*.keychain
+*.pcap
+*.pcapng
+*.cap
+
+# Logs and captures
+*.log
+*.pcap.gz
+tcpdump.log
+
+# Key and credential material
+*shadow
+*passwd
+boxsettings.ini
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Environments and caches
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+
+# Build intermediates
+reports/readable/
+reports/source/*.pdf
+reports/source/*.html
+reports/source/*.png
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Local configuration
+.env
+.env.*
+settings.local.json

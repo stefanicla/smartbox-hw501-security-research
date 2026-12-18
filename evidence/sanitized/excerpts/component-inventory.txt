@@ -1,0 +1,15 @@
+Component inventory (versions from strings and build paths).
+
+UpdateServer / SHTTPD                 1.42
+CPAAProxyEx / AirPlay SDK             320.17.3
+blueware / BTstack vendor             ZA_NAS_BT01 V2.7.2 (20250611)
+mdnsd / Apple mDNSResponder           Engineering Build 2025-04-06
+libMSNUtils / Mongoose                7.8
+protobuf C++ lite                     3.14.0
+BusyBox                               1.33.2
+hostapd / wpa_supplicant              2.10-devel
+glibc                                 2.35
+Linux kernel                          5.4.220
+
+Version-in-range is not proof of reachability or exploitability. Vendor
+backports and exact patch levels are often unknown. See SBX-2026-10.

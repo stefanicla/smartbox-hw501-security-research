@@ -1,0 +1,12 @@
+Sanitized summary of the 2026-12-06 mDNS validation.
+
+- Targeted queries for _carplay-ctrl._tcp, _airplay._tcp, _raop._tcp,
+  _mfi-config._tcp, _hap._tcp and _http._tcp from the AP-side address to the
+  link-local mDNS group timed out.
+- A broad service browse saw the host's own KDE Connect advertisement on wlan0
+  and unrelated devices on the host's wired network. No adapter service or TXT
+  record was observed.
+- This is a negative dynamic result for this run. It does not prove that the
+  adapter never advertises: mDNS responses can be conditional, and the static
+  service/TXT keys remain in the binary. The finding stays statically inferred
+  and is not upgraded to a confirmed serial-number leak.

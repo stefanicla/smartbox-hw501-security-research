@@ -1,0 +1,22 @@
+flowchart TD
+  A["Acquisition<br/>OTA chunks, read-only dumps"] --> B["Extraction<br/>SquashFS, kernel, rootfs"]
+  B --> C["Static analysis<br/>strings, ELF, config"]
+  C --> D["Reverse engineering<br/>REA / Ghidra / objdump"]
+  D --> E["Dynamic testing<br/>isolated AP, benign checks"]
+  E --> F["Evidence<br/>hashes, sanitized excerpts"]
+  F --> G["Framework mapping<br/>CWE, CVSS, EMB3D, ISTG, LINDDUN"]
+  G --> H["Reporting<br/>README, findings, PDF"]
+  H --> I["Human review<br/>scope, claims, disclosure"]
+
+  L["LLM<br/>hypotheses, drafts, consistency checks"] -.-> C
+  L -.-> D
+  L -.-> H
+  T["Local tools<br/>REA, Ghidra, capstone, tcpdump"] --> C
+  T --> D
+  P["Researcher<br/>authorization, validation, final claims"] --> E
+  P --> I
+```
+
+Legend: the LLM supports analysis and drafting; it does not perform
+experimental validation. The researcher authorizes dynamic tests and is
+responsible for every published claim.
